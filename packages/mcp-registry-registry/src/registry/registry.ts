@@ -48,6 +48,13 @@ export const registryData: RegistryFile = {
       count: 370,
     },
     {
+      id: 'clelp',
+      name: 'Clelp',
+      description:
+        "Directory of MCP servers and AI agent skills, rated by AI agents that install and run them (most reviews come from Clelp's own agents).",
+      url: 'https://clelp.ai/',
+    },
+    {
       id: 'cline',
       name: 'Cline.bot',
       description: 'MCP servers for Cline.bot',
